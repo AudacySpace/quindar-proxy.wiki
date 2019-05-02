@@ -16,7 +16,7 @@ The proxy server contains four tabs on the left sidebar.
 Please check out the [Usage Guide](https://github.com/AudacySpace/quindar-proxy/wiki/Usage-Guide) to learn more about Quindar Proxy application. For installation on your local machine, check out the pre-requisites and steps [here](https://github.com/AudacySpace/quindar-proxy/blob/master/CONTRIBUTING.md#contributing-to-the-quindar-code)
 
 ## Contributing
-We encourage you to contribute to Quindar Proxy! Please check out the file [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines about how to proceed.
+We encourage you to contribute to Quindar Proxy! Please check out the file [CONTRIBUTING.md](https://github.com/AudacySpace/quindar-proxy/blob/master/CONTRIBUTING.md) for guidelines about how to proceed.
 
 ## About Us
 Audacy was launched in 2015 by Stanford graduates, SpaceX veterans, and NASA award winners. Audacy delivers anytime and effortless space connectivity, advancing humanity to a new age of commerce, exploration and discovery. Connect online at https://audacy.space.
