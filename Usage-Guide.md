@@ -35,17 +35,6 @@ Example below:
     “data” : “000010101111010100010111”
 }`
 
-
-Configuration File 
-
-1. Each Source is associated with a Configuration File for each Mission sending data via that Source.
-2. Configuration file is a spreadsheet uploaded to Mega Proxy and parsed to store its contents to the database. 
-3. One configuration file can be assigned to multiple Sources.
-4. Configuration File contains all possible parameters, Channel IDs (cid) for a specific mission. 
-5. Configuration file is a spacecraft database which contains all possible parameters received from a particular source for a particular mission.
-6. Configuration File maps cid’s arriving via the Source to Quindar ID’s (qid) and associated metadata like alarm and warning values to be stored in the database.
-7. QID is an identification of a parameter containing platform, system, category and ID of the parameter, delimited by an “_”. Expression will be used to convert the raw data received from the source to actual data value.
-
 ## Mission Library
 
 Data from sources like Gateway Proxy or simulator need to be parsed in the Mega Proxy server before storing it in the database. Sources are mission specific, hence data from each source needs a mission library to parse its contents.
