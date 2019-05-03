@@ -6,7 +6,7 @@ Timeline File is an excel file needed to parse the mission timeline and save it 
 * It contains different events and timeframe for each event during the mission.
 
 ## Timeline File Format
-* This file should have a .xlsx extension. Sample file here.
+* This file should have a .xlsx extension. Sample file [here](https://github.com/AudacySpace/quindar-proxy/tree/master/server/uploads/Timeline).
 * File should contains two sheets named "Sheet1" and "Sheet2"
 * Sheet1 contains the event name, its information and the group it belongs to. File must have the following columns.
     * eventname: Name of the event.The eventname is the eventgroup_actualeventname.Eg: A0_Launch is the eventname where A0 is the eventgroup and Launch is the actual eventname.
