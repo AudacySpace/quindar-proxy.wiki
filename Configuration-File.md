@@ -11,7 +11,7 @@ Configuration File is an excel spreadsheet which contains metadata information a
 7. QID is an identification of a parameter containing platform, system, category and ID of the parameter, delimited by an “_”. Expression will be used to convert the raw data received from the source to actual data value.
 
 ### Configuration File Format
-* This file should have a .xlsx extension. Sample file here.
+* This file should have a .xlsx extension. Sample file [here](https://github.com/AudacySpace/quindar-proxy/blob/master/server/uploads/Configuration/ASimA0.xlsx).
 * The first sheet of the workbook should contain the contents (parameters with metadata).
 * File must have the following columns. 
     * QID:  QID is an ID containing platform, system, category and ID of the parameter, delimited by an “_”.
@@ -55,7 +55,7 @@ Aggregator File is a CSV file needed to parse the telemetry data from source. Th
 Aggregator files are uploaded on Mega Proxy as a supporting file with the main configuration file for a particular mission and source.
 
 ### Aggregator File Format
-* This file should have a .csv extension. Sample file [here].
+* This file should have a .csv extension. Sample file [here](https://github.com/AudacySpace/quindar-proxy/blob/master/server/uploads/Configuration/SimA0Agg.csv).
 * File must have the following columns. 
     * Parameter:  Parameter here refers to QID.
     * Bits: Length of the parameter.
