@@ -63,17 +63,14 @@ Aggregator files are uploaded on Mega Proxy as a supporting file with the main c
 ### File Upload Requirements
 For an aggregator file upload, below are the components required.  
 
-File with csv extension
-Beacon ID
+* File with csv extension
+* Beacon ID
+
 ID(Beacon ID) is the primary key  for the aggregator file upload. If there is an existing aggregator file for a particular configuration, the contents are updated in the database, else added.
 
 Validations mentioned in a table format below. For a failing validation, the user is prompted on the UI.
 
-File	Yes	
-Should have csv extension
-
-Should contain two columns for every row (Parameter and Bits)
-
-Should have numeric value in "Bits" column
-
-ID	Yes	Should be a "number" datatype
+|Component | Required | Validation |
+| -- | ----- | ----- |
+|File |	Yes | Should have csv extension, contain two columns for every row (Parameter and Bits), have numeric value in "Bits" column
+|ID | Yes | Should be a "number" datatype
