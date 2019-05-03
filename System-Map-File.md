@@ -9,11 +9,11 @@ System Map files are a combination of two files, an image file and a JSON file, 
 
 ## System Map File Format
 ### Image File
-* This file should have a .jpg extension. Sample file here.
+* This file should have a .jpg extension. Sample file [here](https://github.com/AudacySpace/quindar-proxy/blob/master/server/uploads/SystemMap/systemmap.JPG).
 * File should not be empty
 
 ### Contents File
-* This file should have .json extension. Sample file here.
+* This file should have .json extension. Sample file [here](https://github.com/AudacySpace/quindar-proxy/blob/master/server/uploads/SystemMap/systemmap-contents.json).
 * File should not be empty
 * File contains
     * id - unique id for each box/data content on the system map. 
